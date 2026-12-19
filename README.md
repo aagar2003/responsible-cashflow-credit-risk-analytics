@@ -61,7 +61,7 @@ pytest tests/ -v
 
 ### Appendix B Out-of-Time Diagnostic Summary (`seed=20261214`)
 
-!\[Figure B.1 Out-of-Time Diagnostics](outputs/figure\_b1\_oot\_diagnostics.png)
+![Figure B.1 Out-of-Time Diagnostics](outputs/figure_b1_oot_diagnostics.png)
 
 * **Model C (Combined Logistic) vs. Model A (Bureau-Only):** `+0.0997` Overall ROC-AUC lift (95% CI `\[+0.0903, +0.1105]`), `+0.1766` Thin-File ROC-AUC lift (95% CI `\[+0.1552, +0.1997]`).
 * **Quarter 1–3 PSI Drift Simulation (Appendix A.3):** Q1 Stable (`PSI = 0.0034`), Q2 Mix Shift (`PSI = 0.1068`, amber monitoring), Q3 Feed Schema + Macro Shock (`PSI = 0.3234`, formal escalation).

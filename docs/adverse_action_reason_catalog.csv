@@ -1,0 +1,10 @@
+feature,reason_description
+net_inflow_after_obligations_ratio,Insufficient net remaining cash flow after recurring monthly obligations
+low_balance_days_90d,Frequent low deposit account balances relative to payment obligations
+recurring_payment_interruptions_6m,Recent interruptions in recurring payment obligations on deposit account
+oldest_trade_age_months,Limited length of established credit history
+bureau_credit_score,Credit score relative to underwriting threshold
+net_cash_buffer_days,Insufficient liquid cash buffer coverage relative to recurring outflows
+income_cv,High variability in recurring deposit inflows
+nsf_overdraft_90d_count,Recent non-sufficient funds or overdraft activity on deposit account
+discretionary_burn_ratio,Elevated discretionary outflow ratio relative to net inflows

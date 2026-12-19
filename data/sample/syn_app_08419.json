@@ -1,0 +1,40 @@
+{
+  "application_id": "SYN-APP-08419",
+  "model_artifact": "Model_C_v1.0",
+  "predicted_pd": 0.168,
+  "policy_cutoff": 0.115,
+  "population_mean_pd": 0.084,
+  "decision": "DECLINED",
+  "counterfactual_pd_after_top3_to_median": 0.079,
+  "counterfactual_decision": "APPROVED",
+  "disclosed_reasons": [
+    {
+      "rank": 1,
+      "feature": "net_inflow_after_obligations_ratio",
+      "delta_log_odds": 0.42
+    },
+    {
+      "rank": 2,
+      "feature": "low_balance_days_90d",
+      "delta_log_odds": 0.31
+    },
+    {
+      "rank": 3,
+      "feature": "recurring_payment_interruptions_6m",
+      "delta_log_odds": 0.24
+    },
+    {
+      "rank": 4,
+      "feature": "oldest_trade_age_months",
+      "delta_log_odds": 0.14
+    }
+  ],
+  "suppressed_factors": [
+    {
+      "feature": "bureau_credit_score",
+      "value": 645,
+      "delta_log_odds": -0.05,
+      "reason": "Risk-reducing vs. thin-file baseline"
+    }
+  ]
+}

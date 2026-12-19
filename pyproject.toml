@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "responsible-cashflow-credit-risk-analytics"
+version = "2.0.0"
+description = "Companion synthetic reference implementation for SSRN Abstract ID 7773480 (Exhibit 27 v2.0.0)."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ashish Agarwal"}]
+requires-python = ">=3.9"

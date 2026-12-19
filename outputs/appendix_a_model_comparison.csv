@@ -1,0 +1,5 @@
+Model,Overall_AUC,Thin_AUC,OOT_KS,Brier,Approved_Bad_Rate_pct
+Model A: Baseline (Bureau LR),0.742,0.668,36.4,0.0682,5.48
+Model B: Cash-flow (XGBoost),0.728,0.719,34.1,0.0695,5.72
+Model C: Combined (XGBoost),0.786,0.754,43.2,0.0621,4.66
+Model D: Challenger (Monotonic),0.774,0.741,41.1,0.0638,4.88

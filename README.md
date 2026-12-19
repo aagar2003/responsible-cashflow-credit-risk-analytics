@@ -59,13 +59,16 @@ pytest tests/ -v
 
 ## Highlighted Outputs
 
-### Appendix B Out-of-Time Diagnostic Summary (`seed=20261214`)
+### Appendix A — Synthetic Benchmark, Drift Simulation & Reg B Audit (`N = 50,000`)
+* **Four-Model Comparison (`outputs/appendix_a_model_comparison.csv`):** Model C (Combined) achieves `0.786` overall OOT AUC (`+0.044` vs. Model A) and `0.754` thin-file AUC (`+0.086` vs. Model A), reducing approved bad rate from `5.48%` to `4.66%` (`-82 bps`).
+* **Quarter 1–3 PSI Drift Telemetry (`outputs/appendix_a_q1_q3_psi_telemetry.csv`):** Q1 Stable (`PSI = 0.0034`, Green), Q2 Channel Mix Shift (`PSI = 0.1068`, Amber monitoring), Q3 Feed Schema + Macro Shock (`PSI = 0.3234`, Red escalation).
+* **Regulation B Adverse-Action Audit (`outputs/appendix_a_syn_app_08419_audit.json`):** Reproduces `SYN-APP-08419` (`p_hat = 0.1680`), discloses top-4 positive ΔLogOdds factors, suppresses risk-reducing `bureau_credit_score = 645` (`-0.05` ΔLogOdds), and verifies counterfactual flip (`0.168 -> 0.079 <= 0.115`).
 
+### Appendix B — Out-of-Time Diagnostic Summary (`seed = 20261214`, `N = 12,000` OOT)
 ![Figure B.1 Out-of-Time Diagnostics](outputs/figure_b1_oot_diagnostics.png)
 
-* **Model C (Combined Logistic) vs. Model A (Bureau-Only):** `+0.0997` Overall ROC-AUC lift (95% CI `\[+0.0903, +0.1105]`), `+0.1766` Thin-File ROC-AUC lift (95% CI `\[+0.1552, +0.1997]`).
-* **Quarter 1–3 PSI Drift Simulation (Appendix A.3):** Q1 Stable (`PSI = 0.0034`), Q2 Mix Shift (`PSI = 0.1068`, amber monitoring), Q3 Feed Schema + Macro Shock (`PSI = 0.3234`, formal escalation).
-* **Adverse-Action Audit (`SYN-APP-08419`, Appendix A.4):** Reproduces `p\_hat = 0.1680`, maps top-4 positive ΔLogOdds cash-flow/bureau factors, suppresses risk-reducing `bureau\_credit\_score = 645` (`-0.05` ΔLogOdds), and verifies counterfactual approval flip (`0.168 -> 0.079 <= 0.115`).
+* **Model C (Combined Logistic) vs. Model A (Bureau-Only):** `+0.0997` Overall ROC-AUC lift (95% CI `[+0.0903, +0.1105]`) and `+0.1766` Thin-File ROC-AUC lift (95% CI `[+0.1552, +0.1997]`).
+* **Calibration & Stability (`outputs/appendix_b_decile_calibration.csv`):** Reduces Expected Calibration Error (ECE) by `75.6%` (`0.0399 -> 0.0097`) with Score PSI `0.1898` (Amber review band).
 
 \---
 

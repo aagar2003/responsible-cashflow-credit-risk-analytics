@@ -2,7 +2,7 @@
 
 **Companion Open-Source Reference Implementation for SSRN Working Paper v2.0.0**  
 *Prepared by:* Ashish Agarwal  
-*SSRN Abstract ID:* **7773480** (Exhibit 27 / Exhibit 27-R)  
+*SSRN Abstract ID:* **7773480**  
 *Version:* `v2.0.0` (Synthetic \& Non-Proprietary Reference Package)
 
 > \*\*Compliance \& Non-Proprietary Disclaimer:\*\*  
@@ -12,7 +12,7 @@
 
 ## Overview
 
-This repository operationalizes the five connected methodologies and two synthetic worked examples in **Exhibit 27 — *Responsible Cash-Flow Credit-Risk Analytics: Feature Development, Validation, Monitoring, and Decision Transparency Framework***:
+This repository operationalizes the five connected methodologies and two synthetic worked examples in ***Responsible Cash-Flow Credit-Risk Analytics: Feature Development, Validation, Monitoring, and Decision Transparency Framework***:
 
 1. **Methodology 1 (Section II):** Consumer-permissioned cash-flow data quality, normalization, and 6 feature families.
 2. **Methodology 2 (Section III):** Four-model comparative validation (Models A–D), reject-inference sensitivity, calibration, and paired bootstrap confidence intervals.
